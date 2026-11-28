@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:28:21.339Z",
+  "updatedAt": "2026-11-28T15:30:31.700Z",
   "stores": [
     {
       "id": "ps-direct",
@@ -55,13 +55,13 @@
       "url": "https://www.saturn.de/de/product/_sony-playstationr5-pro-2-tb-konsole-3018022.html",
       "priority": 3,
       "status": "unknown",
-      "reason": "error",
-      "via": null,
+      "reason": "blocked",
+      "via": "browser",
       "capped": false,
       "price": 899.99,
       "lastInStockAt": "2026-11-27T09:47:29.817Z",
       "note": "Same article no. 3018022 as MediaMarkt; JSON-LD OutOfStock seen; likely bot-blocked",
-      "unknownStreak": 3,
+      "unknownStreak": 4,
       "known": "out_of_stock",
       "cart": null,
       "cartDetail": null,
