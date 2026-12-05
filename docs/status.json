@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:06:18.448Z",
+  "updatedAt": "2026-12-05T05:08:16.587Z",
   "stores": [
     {
       "id": "ps-direct",
@@ -13,7 +13,7 @@
       "price": 899.99,
       "lastInStockAt": null,
       "note": "URL from search; page text \"Derzeit nicht vorrätig\" seen when OOS; max 1 per order; queue/bot protection likely",
-      "unknownStreak": 121,
+      "unknownStreak": 122,
       "known": "out_of_stock",
       "cart": null,
       "cartDetail": null,
