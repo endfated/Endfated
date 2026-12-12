@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:37:17.887Z",
+  "updatedAt": "2026-12-12T06:39:17.663Z",
   "stores": [
     {
       "id": "ps-direct",
@@ -61,7 +61,7 @@
       "price": 899.99,
       "lastInStockAt": "2026-11-27T09:47:29.817Z",
       "note": "Same article no. 3018022 as MediaMarkt; JSON-LD OutOfStock seen; likely bot-blocked",
-      "unknownStreak": 2,
+      "unknownStreak": 3,
       "known": "out_of_stock",
       "cart": null,
       "cartDetail": null,
