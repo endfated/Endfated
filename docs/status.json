@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:55:35.950Z",
+  "updatedAt": "2027-01-02T10:57:30.442Z",
   "stores": [
     {
       "id": "ps-direct",
@@ -84,7 +84,7 @@
       "price": null,
       "lastInStockAt": null,
       "note": "No JSON-LD; buy button only shown when in stock (verified live 2026-11-01)",
-      "unknownStreak": 1884,
+      "unknownStreak": 1885,
       "known": "out_of_stock",
       "cart": null,
       "cartDetail": null,
